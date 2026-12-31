@@ -1,0 +1,1 @@
+{"ok":true,"source":"Open-Meteo.com","grid":{"lat":-2.5,"lon":118.0},"current":{"temp_c":28.1,"label":"MENDUNG","kind":"overcast","weather_code":3,"is_day":false,"cloud_cover":100.0,"humidity":82.0,"wind_kmh":11.7,"precip_mm":0.0,"rain_mm":0.0,"time":"2026-12-31T17:30"},"fetched_at":"2026-12-31T10:38:42+00:00","fetched_at_wib":"31/12/2026 17:38 WIB","stale":false}

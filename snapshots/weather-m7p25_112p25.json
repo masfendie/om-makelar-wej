@@ -1,0 +1,1 @@
+{"ok":true,"source":"Open-Meteo.com","grid":{"lat":-7.25,"lon":112.25},"current":{"temp_c":26.5,"label":"GERIMIS","kind":"drizzle","weather_code":51,"is_day":true,"cloud_cover":100.0,"humidity":94.0,"wind_kmh":5.4,"precip_mm":0.03,"rain_mm":0.03,"time":"2026-12-31T17:30"},"fetched_at":"2026-12-31T10:38:40+00:00","fetched_at_wib":"31/12/2026 17:38 WIB","stale":false}
